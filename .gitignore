@@ -1,0 +1,8 @@
+.metadata
+
+Laba1/.settings/
+Laba1/Debug/
+Laba1/Drivers/
+
+Laba1/STM32F407VETX_FLASH.ld
+Laba1/STM32F407VETX_RAM.ld
