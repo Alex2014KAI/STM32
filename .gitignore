@@ -13,3 +13,17 @@ Laba2/Drivers/
 
 Laba2/STM32F407VETX_FLASH.ld
 Laba2/STM32F407VETX_RAM.ld
+
+Laba3/.settings/
+Laba3/Debug/
+Laba3/Drivers/
+
+Laba3/STM32F407VETX_FLASH.ld
+Laba3/STM32F407VETX_RAM.ld
+
+Laba4/.settings/
+Laba4/Debug/
+Laba4/Drivers/
+
+Laba4/STM32F407VETX_FLASH.ld
+Laba4/STM32F407VETX_RAM.ld
